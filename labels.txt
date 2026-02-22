@@ -1,0 +1,9 @@
+0 Call me
+1 Good Luck
+2 Hello
+3 Love You
+4 No
+5 Oky
+6 Please
+7 Thank You
+8 Yes
